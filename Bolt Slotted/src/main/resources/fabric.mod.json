@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "boltslotted",
+	"version": "1.0.0",
+	"name": "Bolt Slotted",
+	"description": "A premium cheat made by jayawsom (https://www.youtube.com/@dusztygtag)",
+	"authors": ["jay"],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/modid/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.boltslotted.BoltSlotted"
+		],
+		"client": [
+			"com.boltslotted.BoltSlotted"
+		]
+	},
+	"mixins": [
+		"modid.mixins.json",
+		{
+			"config": "modid.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
