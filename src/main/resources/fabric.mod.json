@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "boltslotted",
+  "version": "1.0.0",
+  "name": "Bolt Slotted",
+  "description": "Your mod description here",
+  "authors": [ "peoph" ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/boltslotted/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.boltslotted.BoltSlotted"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric": "*",
+    "minecraft": "1.21.1"
+  }
+}
